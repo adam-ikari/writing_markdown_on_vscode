@@ -1,11 +1,11 @@
-# Welcome to [Slidev](https://github.com/slidevjs/slidev)!
+# 欢迎使用 [Slidev](https://github.com/slidevjs/slidev)！
 
-To start the slide show:
+要开始幻灯片演示：
 
 - `pnpm install`
 - `pnpm dev`
-- visit <http://localhost:3030>
+- 访问 <http://localhost:3030>
 
-Edit the [slides.md](./slides.md) to see the changes.
+编辑 [slides.md](./slides.md) 文件查看更改效果。
 
-Learn more about Slidev at the [documentation](https://sli.dev/).
+在[文档](https://sli.dev/)中了解更多关于 Slidev 的信息。
